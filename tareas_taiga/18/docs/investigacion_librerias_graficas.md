@@ -24,8 +24,8 @@ cargar y reentrenar modelos, y ver sus métricas).
 ## Decisión
 Se elige **Tkinter (con los widgets `ttk`)** y **Matplotlib** para las gráficas.
 Cumple los cuatro criterios; si en sprints futuros se necesita una interfaz más
-avanzada, la lógica (carpeta `src/modelo`) está separada de la vista
-(`src/gui`), por lo que se podría migrar a PySide6 sin reescribir el modelo.
+avanzada, la lógica (carpetas `src/data` y el módulo de modelos) está separada de la
+vista (`src/ui`), por lo que se podría migrar a PySide6 sin reescribir el modelo.
 
 ## Referencias
 - https://docs.python.org/3/library/tkinter.html

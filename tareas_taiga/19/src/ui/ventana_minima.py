@@ -9,7 +9,7 @@ class VentanaMinima(tk.Tk):
 
     def __init__(self) -> None:
         super().__init__()
-        self.title("Predicción de demanda eléctrica - Ventana mínima")
+        self.title("Previsión de demanda eléctrica - Ventana mínima")
         self.geometry("420x160")
 
         ttk.Label(self, text="Escribe un texto:").pack(pady=(15, 5))
